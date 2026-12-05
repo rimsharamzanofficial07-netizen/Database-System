@@ -10,3 +10,5 @@ c)  Show every employee except those in IT, with the highest-paid first.
 <img width="963" height="197" alt="image" src="https://github.com/user-attachments/assets/c7bd56fe-7cdd-46a3-9e32-74150161d135" />
 
 <img width="963" height="197" alt="image" src="https://github.com/user-attachments/assets/efd7693c-d88a-4c77-a60a-3e9b2d1d6f49" />
+
+![Uploading image.png…]()
