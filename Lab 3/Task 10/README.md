@@ -1,2 +1,3 @@
 (External views and responsible access): Create a view named Dept_Directory that shows only EmpName and Department (no salary). Using the labuser account from Lab 1, grant SELECT on the view only, then explain in your report why this view is more appropriate than giving labuser access to the whole Employees table.
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/f9a5bbf6-16d6-4ac2-9fd5-8808aca7b44a" />
+
+![Uploading image.png…]()
