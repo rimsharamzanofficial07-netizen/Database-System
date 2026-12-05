@@ -28,16 +28,19 @@ INSERT INTO Employees VALUES (107, 'Mishi',         'HR',       90000);
 INSERT INTO Employees VALUES (108, 'Haroon',        'HR',      100000);
 
 -- a) Show HR employees with salaries below 120,000, from the lowest salary to the highest
-SELECT * FROM Employees
+SELECT *
+FROM Employees
 WHERE Department = 'HR' AND Salary < 120000
 ORDER BY Salary ASC;
 
 -- b) Show Finance and IT employees who earn at least 90,000, sorted by EmpName alphabetically
-SELECT * FROM Employees
+SELECT *
+FROM Employees
 WHERE (Department = 'Finance' OR Department = 'IT') AND Salary >= 90000
 ORDER BY EmpName ASC;
 
 -- c) Show every employee except those in IT, with the highest-paid first
-SELECT * FROM Employees
+SELECT *
+FROM Employees
 WHERE Department <> 'IT'
 ORDER BY Salary DESC;
