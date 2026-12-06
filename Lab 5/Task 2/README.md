@@ -11,3 +11,7 @@ Task 2: Insert the sample data from Section 6.2 and run SELECT * on all four tab
 
 ###
 <img width="975" height="521" alt="image" src="https://github.com/user-attachments/assets/1196803e-7bc7-4cb6-aa47-13afc2530df3" />
+
+
+###
+![Uploading image.png…]()
