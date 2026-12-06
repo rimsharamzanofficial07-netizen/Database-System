@@ -1,9 +1,8 @@
-Task 11 (PLO-5 Modern Tool Usage): Complete the tool log below for the tool you used, and attach a screenshot of the tool's version or About window.
+A manager receives a billing report that says "average discount per bill: 1,900". It was built with AVG(discount). The manager approves a budget on this figure, and nobody has corrected it for a month. Complete the table as a transparent risk report you would send to the manager.
 
-| **Item** | **Your entry** |
+| **Item** | **Your answer** |
 | :--- | :--- |
-| **Tool and version** | MySQL Workbench 8.0 |
-| **Database platform and version** | MySQL 8.0.46 |
-| **Feature used to run the script** | Execute SQL Statement |
-| **One feature that saved time** | SQL Editor and Query History |
-| **One error message you met and how you fixed it** | `Table already exists`. I checked the existing table and avoided creating it again. |
+| **What went wrong, in plain words** | The `AVG(discount)` function ignored `NULL` values and calculated the average using only recorded discounts. |
+| **Which rows were left out** | The 5 bills having `NULL` discounts were left out. |
+| **The fix and the function used** | Use `AVG(IFNULL(discount, 0))` to treat `NULL` discounts as zero. |
+| **Risk if the problem is not reported** | The manager may approve an incorrect budget because the average discount is higher than the actual average for all bills. |
