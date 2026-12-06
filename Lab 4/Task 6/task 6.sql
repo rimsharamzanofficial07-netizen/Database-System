@@ -1,4 +1,8 @@
--- 6: Write a query that returns each customer name in proper case, a three-letter customer code built with SUBSTR and UPPER, and the length of the name. Sort the result by name. Attach a screenshot of the query and its output.
+/*
+6: Write a query that returns each customer name in proper case, a three-letter customer code built with SUBSTR and UPPER, and the length of the name.
+Sort the result by name. Attach a screenshot of the query and its output.
+*/
+
 CREATE TABLE customer (
     customer_id INT PRIMARY KEY,
     cust_name VARCHAR(50),
