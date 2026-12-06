@@ -1,0 +1,4 @@
+: Show the number of bills and the total amount for each month (use the syntax for your platform from Appendix A), and keep only the months with a total above 100000. State which month is removed and why. Attach a screenshot of the query and its output.: Show the number of bills and the total amount for each month (use the syntax for your platform from Appendix A), and keep only the months with a total above 100000. State which month is removed and why. Attach a screenshot of the query and its output.: Show the number of bills and the total amount for each month (use the syntax for your platform from Appendix A), and keep only the months with a total above 100000. State which month is removed and why. Attach a screenshot of the query and its output.
+
+###
+<img width="624" height="236" alt="image" src="https://github.com/user-attachments/assets/4f6949d2-1dad-43fb-af7d-a47f6a228ce6" />
