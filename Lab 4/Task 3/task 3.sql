@@ -1,8 +1,4 @@
-/*
- 3: Create the BookstoreDB database (or your Oracle schema) and the five tables using the script in Section 6.1. 
-Attach a screenshot showing the statements and the successful execution messages.
-*/
-
+-- 3
 CREATE DATABASE BookstoreDB;
 USE BookstoreDB;
 
@@ -51,3 +47,7 @@ CREATE TABLE Order_Item (
     FOREIGN KEY (BookID)
         REFERENCES Book(BookID)
 );
+
+USE BookstoreDB;
+SHOW TABLES;
+```[cite: 28, 29, 30, 31, 32, 33, 34, 35, 36]
