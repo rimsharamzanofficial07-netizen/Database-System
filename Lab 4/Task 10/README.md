@@ -1,7 +1,7 @@
 A university has these rules. Students enrol in courses; a student may enrol in many courses and a course has many students; each enrolment records a grade; each course is taught by exactly one instructor; each instructor belongs to exactly one department. Draw the ER diagram, resolve any M:N with a bridge entity, mark weak entities, and complete a justification table that cites a rule for every cardinality. Attach the diagram and the table.
 
 ###
-<img width="975" height="891" alt="image" src="https://github.com/user-attachments/assets/c1b68db5-c83a-432b-b80f-52cfc67b5f25" />
+<img width="975" height="891" alt="image" src="https://github.com/user-attachments/assets/941b5008-a9aa-45b0-8975-b0407c5f0db9" />
 
 **1. Entities and Primary Keys**
 | **Entity** | **Primary Key** | **Type** |
